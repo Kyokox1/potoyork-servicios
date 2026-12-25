@@ -1,0 +1,93 @@
+POTOYORK SERVICIOS - Prototipo web (solo frontend)
+====================================================
+
+Prototipo académico que muestra cómo funcionará la plataforma. No tiene
+servidor ni base de datos: todo es simulado y los datos son ficticios.
+
+
+1. INSTALACIÓN (forma rápida, recomendada)
+------------------------------------------
+No hay que instalar nada.
+
+  1) Descomprime el archivo .zip (clic derecho > "Extraer todo").
+     No abras la página desde dentro del .zip.
+  2) Entra en la carpeta "potoyork-prototipo".
+  3) Haz doble clic en "index.html".
+
+Se abre en el navegador (probado en Google Chrome). Funciona sin internet.
+
+
+2. OPCIONAL: abrirlo con un servidor local
+------------------------------------------
+Opción A, con Python 3 instalado. Abre una terminal dentro de la carpeta
+"potoyork-prototipo" y escribe:
+
+    python -m http.server 8000
+
+(en algunos equipos: "py -m http.server 8000" o "python3 -m http.server 8000")
+Luego visita  http://localhost:8000  . Para detenerlo: Ctrl + C.
+
+Opción B, con Visual Studio Code: instala la extensión "Live Server",
+abre la carpeta, clic derecho en index.html > "Open with Live Server".
+
+Para verlo en un celular de la misma red WiFi usa la opción A y visita
+http://IP-DE-TU-COMPUTADORA:8000 (el firewall puede pedir permiso).
+
+
+3. CUENTAS DE DEMOSTRACIÓN
+--------------------------
+En la barra azul superior, "Ver como":
+
+  Visitante        navega sin cuenta
+  Cliente (María)  busca, contacta, guarda favoritos y califica
+  Técnico (Carlos) atiende solicitudes, galería y plan Destacado
+  Administrador    verifica perfiles, modera y revisa ingresos
+
+Para crear una cuenta de cliente nueva, el código de verificación es 1234.
+"Reiniciar" devuelve los datos de ejemplo. Hazlo antes de cada presentación.
+
+
+4. GUION SUGERIDO PARA PRESENTAR (unos 5 minutos)
+-------------------------------------------------
+  1) Pulsa "Reiniciar". En el inicio busca "fuga de agua".
+  2) Prueba los filtros y cambia a la vista "Mapa".
+  3) Como Cliente (María): abre un perfil, guárdalo en favoritos y
+     escríbele por WhatsApp (simulado).
+  4) En "Mi cuenta", califica el trabajo pendiente de Juan Quispe.
+  5) Como Técnico (Carlos): acepta una solicitud y contrata el plan
+     Destacado con el QR de demostración.
+  6) Como Visitante: "Ofrecer mis servicios" > "Rellenar con datos de
+     ejemplo" y envía el perfil.
+  7) Como Administrador: aprueba el perfil, revisa el comentario
+     denunciado y mira el resumen de indicadores.
+
+
+5. ESTRUCTURA DE ARCHIVOS
+-------------------------
+  index.html              página principal
+  css/estilos.css         colores y diseño (variables al inicio)
+  css/fuentes.css         tipografía Roboto incrustada
+  js/datos.js             datos de ejemplo (edita aquí técnicos y precios)
+  js/estado.js            "base de datos" simulada (localStorage)
+  js/componentes.js       tarjetas, mapa, ventanas y avisos
+  js/vistas/publicas.js   inicio, búsqueda, perfil, planes, anunciar
+  js/vistas/usuarios.js   ingreso, mi cuenta, registro y panel del técnico
+  js/vistas/admin.js      administración
+  js/app.js               navegación y acciones
+  js/iconos.js            iconos
+  assets/logo/            logotipo, isotipo y favicon (tomados del Word)
+
+Si cambias js/datos.js, pulsa "Reiniciar" para ver los cambios.
+
+
+6. QUÉ ES SIMULADO
+------------------
+Inicio de sesión, WhatsApp, llamadas, mensajes, pagos QR, verificación de
+identidad, mapa (esquemático) y estadísticas. Las fotos que subas se
+guardan solo en tu navegador. No uses datos personales reales.
+
+
+LICENCIAS DE TERCEROS
+---------------------
+Tipografía Roboto: SIL Open Font License (css/fuentes-LICENCIA.txt).
+Iconos Lucide: licencia ISC (js/iconos-LICENCIA.txt).
